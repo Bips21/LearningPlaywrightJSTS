@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript do...while loop</title>
+  <desc id="desc">A do...while loop executes its body first, checks the condition afterward, and repeats only while that condition is true.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#164e63"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+  <rect width="960" height="430" rx="28" fill="url(#bg)"/>
+  <text x="56" y="67" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">do...while checks after running the body</text>
+  <rect x="104" y="157" width="272" height="86" rx="17" fill="#115e59" stroke="#2dd4bf" stroke-width="2"/><text x="240" y="191" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">DO — RUN BODY FIRST</text><text x="240" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">work(); update();</text>
+  <path d="M378 200H503" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M620 143L724 200L620 257L516 200Z" fill="#312e81" stroke="#a78bfa" stroke-width="2"/><text x="620" y="196" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">CHECK</text><text x="620" y="219" text-anchor="middle" fill="#e9d5ff" font-family="Consolas,monospace" font-size="16">condition?</text>
+  <path d="M725 200H817V291H240V247" fill="none" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/><text x="747" y="187" fill="#5eead4" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">TRUE · REPEAT</text>
+  <path d="M620 260V350H774" fill="none" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/><text x="653" y="335" fill="#fda4af" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">FALSE · EXIT</text><text x="798" y="356" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="15">continue</text>
+  <rect x="111" y="333" width="260" height="45" rx="13" fill="#334155"/><text x="241" y="362" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="15">The body always runs at least once.</text>
+</svg>

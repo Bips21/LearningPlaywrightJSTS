@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript switch statement</title>
+  <desc id="desc">A switch expression is compared against cases, runs the matching branch, and uses default if no case matches.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+  <rect width="960" height="420" rx="28" fill="url(#bg)"/>
+  <text x="56" y="67" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">One value, several explicit cases</text>
+  <rect x="56" y="157" width="190" height="82" rx="16" fill="#334155" stroke="#94a3b8"/><text x="151" y="190" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">EXPRESSION</text><text x="151" y="219" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">statusCode</text>
+  <path d="M248 198H320" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="337" y="121" width="220" height="54" rx="13" fill="#1e3a8a" stroke="#60a5fa"/><text x="447" y="155" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">case 200</text>
+  <rect x="337" y="185" width="220" height="54" rx="13" fill="#1e3a8a" stroke="#60a5fa"/><text x="447" y="219" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">case 404</text>
+  <rect x="337" y="249" width="220" height="54" rx="13" fill="#334155" stroke="#94a3b8"/><text x="447" y="283" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">default</text>
+  <path d="M558 148H622M558 212H622M558 276H622" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="642" y="126" width="260" height="48" rx="12" fill="#115e59" stroke="#2dd4bf"/><text x="772" y="157" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="16">Handle success</text>
+  <rect x="642" y="190" width="260" height="48" rx="12" fill="#881337" stroke="#fb7185"/><text x="772" y="221" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="16">Handle not found</text>
+  <rect x="642" y="254" width="260" height="48" rx="12" fill="#334155" stroke="#94a3b8"/><text x="772" y="285" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="16">Handle other values</text>
+  <text x="480" y="359" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="15">Use break to prevent fall-through; group cases when they share behavior.</text>
+</svg>

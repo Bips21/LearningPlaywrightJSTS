@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">Node.js runs a JavaScript file</title>
+  <desc id="desc">A JavaScript source file is passed to the Node.js runtime, which executes it and prints output in the terminal.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#164e63"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+  <rect width="960" height="390" rx="28" fill="url(#bg)"/>
+  <text x="56" y="68" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">Run your first JavaScript file</text>
+  <rect x="55" y="148" width="210" height="125" rx="18" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+  <path d="M88 179h65l18 18v51H88z" fill="#172554" stroke="#93c5fd" stroke-width="2"/><path d="M153 179v19h18" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <text x="175" y="216" fill="#f8fafc" font-family="Consolas,monospace" font-size="15">console.log()</text><text x="160" y="251" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="15">01_HelloWorld.js</text>
+  <path d="M278 210H365" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="385" y="148" width="190" height="125" rx="18" fill="#14532d" stroke="#4ade80" stroke-width="2"/>
+  <text x="480" y="198" text-anchor="middle" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">RUNTIME</text><text x="480" y="232" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Node.js</text><text x="480" y="255" text-anchor="middle" fill="#bbf7d0" font-family="Segoe UI,Arial,sans-serif" font-size="13">executes JavaScript</text>
+  <path d="M588 210H675" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="695" y="148" width="210" height="125" rx="18" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <text x="800" y="186" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">TERMINAL</text><text x="800" y="222" text-anchor="middle" fill="#5eead4" font-family="Consolas,monospace" font-size="17">$ node file.js</text><text x="800" y="250" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="15">Hello, world!</text>
+  <text x="480" y="333" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="16">Write code → run it with Node → inspect the output</text>
+</svg>

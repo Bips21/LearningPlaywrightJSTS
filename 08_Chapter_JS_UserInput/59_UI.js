@@ -1,8 +1,15 @@
-let num = prompt("Enter a number:");
-num = Number(num);  // convert string to number
+const input = prompt("Enter a number:");
 
-if (num % 2 === 0) {
-    console.log(num + " is Even");
+if (input === null || input.trim() === "") {
+    console.log("No number entered.");
 } else {
-    console.log(num + " is Odd");
+    const num = Number(input);
+
+    if (!Number.isFinite(num)) {
+        console.log("Please enter a valid number.");
+    } else if (num % 2 === 0) {
+        console.log(num + " is Even");
+    } else {
+        console.log(num + " is Odd");
+    }
 }

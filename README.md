@@ -10,7 +10,9 @@ A hands-on learning project for building JavaScript fundamentals and progressing
 
 - [Project Overview](#project-overview)
 - [Chapter-by-Chapter Learning Guide](#chapter-by-chapter-learning-guide)
+- [Chapter Diagrams](#chapter-diagrams)
 - [JavaScript Examples](#javascript-examples)
+- [Practice Tasks](#practice-tasks)
 - [Concept Diagrams](#concept-diagrams)
 - [Playwright Learning Roadmap](#playwright-learning-roadmap)
 - [Getting Started](#getting-started)
@@ -43,6 +45,27 @@ Start with JavaScript syntax, values, and operators; then practice conditions, s
 | [09 · For Loops](09_Chapter_Loops/) | Repetition, loop initialization/condition/update, and practice questions | [For loop](09_Chapter_Loops/64_For_Loop.js) |
 | [10 · While Loops](10_Chapter_While_Loop/) | Condition-first loops, counters, and breaking out of a loop | [While loop](10_Chapter_While_Loop/70_ICU.js) |
 | [11 · Do…While Loops](11_Chapter__Do_While_Loop/) | Body-first repetition, nested loops, and comparison with `while` | [Do…while vs. while](11_Chapter__Do_While_Loop/75.IQ.js) |
+| [12 · Arrays](12_Chapter_Arrays/) | Creating, accessing, modifying, searching, iterating, and transforming arrays | [Array transformations](12_Chapter_Arrays/89_Array_Transform.js) |
+
+### Chapter Diagrams
+
+Each chapter has a matching visual. The conditions and while-loop chapters reuse the existing condition and loop diagrams; the other chapter diagrams are original assets in `assets/images/`.
+
+| Chapter | Learning visual |
+| --- | --- |
+| 00 · Prompt Engineering | <img src="assets/images/ch00-ricepot-prompt-framework.svg" alt="RICE-POT prompt components: Role, Instructions, Context, Examples, Parameters, Output, and Tone" width="320"> |
+| 01 · JavaScript Basics | <img src="assets/images/ch01-node-runs-file.svg" alt="JavaScript file executed by Node.js and displayed in a terminal" width="320"> |
+| 02 · Keywords & Identifiers | <img src="assets/images/ch02-js-engine-identifiers.svg" alt="JavaScript source parsed by an engine, with identifiers naming values" width="320"> |
+| 03 · Literals | <img src="assets/images/ch03-javascript-value-types.svg" alt="JavaScript number, string, boolean, undefined, null, and BigInt examples" width="320"> |
+| 04 · Operators | <img src="assets/images/ch04-javascript-operators.svg" alt="Arithmetic, comparison, logical, conditional, and assignment operator examples" width="320"> |
+| 05 · Increment & Decrement | <img src="assets/images/ch05-increment-decrement.svg" alt="Prefix and postfix increment order plus nullish coalescing fallback" width="320"> |
+| 06 · If / Else Conditions | <img src="assets/images/condition-flow.svg" alt="Condition flow branching to true or false before the program continues" width="320"> |
+| 07 · Switch | <img src="assets/images/ch07-switch-branches.svg" alt="Switch expression matched to explicit cases or a default branch" width="320"> |
+| 08 · User Input | <img src="assets/images/ch08-user-input.svg" alt="Browser and Node.js input sources flowing into read, convert, validate, and use steps" width="320"> |
+| 09 · For Loops | <img src="assets/images/ch09-for-loop.svg" alt="For-loop initialization, condition, body, update, and exit flow" width="320"> |
+| 10 · While Loops | <img src="assets/images/loop-flow.svg" alt="While-loop initialization, condition check, repeated body, update, and exit" width="320"> |
+| 11 · Do…While Loops | <img src="assets/images/ch11-do-while-loop.svg" alt="Do-while loop runs its body before checking whether to repeat" width="320"> |
+| 12 · Arrays | <img src="assets/images/ch12-array-operations.svg" alt="Array elements and access, modification, search, iteration, and transformation operations" width="320"> |
 
 ## JavaScript Examples
 
@@ -55,9 +78,20 @@ node 06_Chapter_If_Else_Statement_Condition/47_If_Else_Nested.js
 node 09_Chapter_Loops/64_For_Loop.js
 node 10_Chapter_While_Loop/70_ICU.js
 node 11_Chapter__Do_While_Loop/75.IQ.js
+node 12_Chapter_Arrays/89_Array_Transform.js
 ```
 
 Each file is a standalone example. Some files in the user-input chapter wait for terminal input; `59_UI.js` uses the browser's `prompt()` API, and `61_Prompt_Sync.js` requires the separate `prompt-sync` package.
+
+## Practice Tasks
+
+The `Oct_Task/` folder contains standalone exercises for greeting a user, reading input, printing a multiplication table, FizzBuzz, grade calculation, and triangle classification. Input-driven tasks read from standard input; for example:
+
+```sh
+node "Oct_Task/04.FizzBuzz.js"
+```
+
+Enter a positive integer, then send end-of-input to finish.
 
 ## Concept Diagrams
 
@@ -108,7 +142,7 @@ For current installation and API guidance, see the [official Playwright document
 3. Run one of the examples above with `node`.
 4. Follow the chapters in order, experimenting with the examples as you go.
 
-No package installation is needed for the standalone JavaScript examples, except `61_Prompt_Sync.js`, which imports `prompt-sync`.
+The examples require Node.js 18 or later. Most use only Node.js built-ins; to run `61_Prompt_Sync.js`, install the pinned `prompt-sync` dependency once with `npm ci` from the repository root.
 
 ## Project Structure
 
@@ -116,8 +150,21 @@ No package installation is needed for the standalone JavaScript examples, except
 .
 |-- .gitignore
 |-- README.md
+|-- package.json
+|-- package-lock.json
 |-- assets/
 |   `-- images/
+|       |-- ch00-ricepot-prompt-framework.svg
+|       |-- ch01-node-runs-file.svg
+|       |-- ch02-js-engine-identifiers.svg
+|       |-- ch03-javascript-value-types.svg
+|       |-- ch04-javascript-operators.svg
+|       |-- ch05-increment-decrement.svg
+|       |-- ch07-switch-branches.svg
+|       |-- ch08-user-input.svg
+|       |-- ch09-for-loop.svg
+|       |-- ch11-do-while-loop.svg
+|       |-- ch12-array-operations.svg
 |       |-- condition-flow.svg
 |       |-- function-anatomy.svg
 |       |-- javascript-learning-map.svg
@@ -213,9 +260,31 @@ No package installation is needed for the standalone JavaScript examples, except
 |   |-- 71_IQ.js
 |   |-- 72_IQ.js
 |   `-- 73_IQ_Break.js
-`-- 11_Chapter__Do_While_Loop/
+|-- 11_Chapter__Do_While_Loop/
     |-- 74_IQ.js
     |-- 75.IQ.js
     |-- 76_Nested.js
     `-- 77_IQ.js
+|-- 12_Chapter_Arrays/
+|   |-- 78_Arrays.js
+|   |-- 79_Array.js
+|   |-- 80_Array.js
+|   |-- 81_Array.js
+|   |-- 82_Create.js
+|   |-- 83_Access_Modify.js
+|   |-- 84_Adding_Removing.js
+|   |-- 85_Array.js
+|   |-- 86_Searching.js
+|   |-- 87_Find.js
+|   |-- 88_Iterate.js
+|   `-- 89_Array_Transform.js
+`-- Oct_Task/
+    |-- 01.Hello World.js
+    |-- 02.How to Take Input from Users.js
+    |-- 03.Table Print using System.out.printf.js
+    |-- 04.FizzBuzz.js
+    |-- 05.Grade Calculator.js
+    `-- 07.Triangle Classifier.js
 ```
+
+Use `npm ci` at the repository root to install the declared dependency for `61_Prompt_Sync.js`. The `node_modules/` directory is ignored by Git.

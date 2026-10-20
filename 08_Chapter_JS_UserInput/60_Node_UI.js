@@ -6,9 +6,13 @@ const rl = readline.createInterface({
 });
 
 rl.question("Enter a number: ", (input) => {
-       let num = Number(input);
+    const trimmedInput = input.trim();
+    const num = Number(trimmedInput);
 
-    if (num % 2 === 0) {
+    if (!trimmedInput || !Number.isFinite(num)) {
+        console.error("Please enter a valid number.");
+        process.exitCode = 1;
+    } else if (num % 2 === 0) {
         console.log(num + " is Even");
     } else {
         console.log(num + " is Odd");

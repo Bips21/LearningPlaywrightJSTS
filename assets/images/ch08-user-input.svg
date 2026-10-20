@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript user input paths</title>
+  <desc id="desc">Input can come from a browser prompt, Node.js readline, a prompt-sync package, or standard input, then be processed by the program.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#164e63"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+  <rect width="960" height="420" rx="28" fill="url(#bg)"/>
+  <text x="56" y="67" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">Collect input, then process a value</text>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="16">
+    <rect x="58" y="118" width="300" height="52" rx="13" fill="#1e3a8a" stroke="#60a5fa"/><text x="208" y="151" text-anchor="middle" fill="#f8fafc">Browser prompt()</text>
+    <rect x="58" y="184" width="300" height="52" rx="13" fill="#312e81" stroke="#a78bfa"/><text x="208" y="217" text-anchor="middle" fill="#f8fafc">Node.js readline</text>
+    <rect x="58" y="250" width="300" height="52" rx="13" fill="#854d0e" stroke="#facc15"/><text x="208" y="283" text-anchor="middle" fill="#f8fafc">prompt-sync package</text>
+    <rect x="58" y="316" width="300" height="52" rx="13" fill="#334155" stroke="#94a3b8"/><text x="208" y="349" text-anchor="middle" fill="#f8fafc">Standard input (stdin)</text>
+  </g>
+  <path d="M365 144H505M365 210H505M365 276H505M365 342H505M505 144V342" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M506 243H584" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="603" y="178" width="285" height="130" rx="18" fill="#115e59" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="746" y="216" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">PROGRAM</text><text x="746" y="251" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="19">read → convert →</text><text x="746" y="280" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="19">validate → use</text>
+  <text x="480" y="395" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="14">Choose an input API that matches the browser or Node.js runtime.</text>
+</svg>

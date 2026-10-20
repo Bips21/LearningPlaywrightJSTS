@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript for-loop cycle</title>
+  <desc id="desc">A for loop initializes a counter, checks a condition, runs the body, updates the counter, and repeats until the condition is false.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#172554"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+  <rect width="960" height="430" rx="28" fill="url(#bg)"/>
+  <text x="56" y="67" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">The three parts of a for loop</text>
+  <rect x="58" y="150" width="220" height="82" rx="16" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/><text x="168" y="182" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">INITIALIZE</text><text x="168" y="211" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">let i = 0</text>
+  <path d="M280 191H350" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M458 132L562 191L458 250L354 191Z" fill="#312e81" stroke="#a78bfa" stroke-width="2"/><text x="458" y="187" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">CONDITION</text><text x="458" y="210" text-anchor="middle" fill="#e9d5ff" font-family="Consolas,monospace" font-size="16">i &lt; 10?</text>
+  <path d="M565 191H645" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/><text x="595" y="178" fill="#5eead4" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">TRUE</text>
+  <rect x="664" y="150" width="238" height="82" rx="16" fill="#115e59" stroke="#2dd4bf" stroke-width="2"/><text x="783" y="182" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">RUN BODY</text><text x="783" y="211" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="18">console.log(i)</text>
+  <path d="M783 235V310H168V238" fill="none" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/><text x="465" y="301" text-anchor="middle" fill="#cbd5e1" font-family="Consolas,monospace" font-size="16">UPDATE: i++ → check again</text>
+  <path d="M458 254V352H661" fill="none" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)"/><text x="494" y="279" fill="#fda4af" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">FALSE</text><text x="688" y="358" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="15">exit loop</text>
+</svg>
