@@ -45,7 +45,7 @@ Start with JavaScript syntax, values, and operators; then practice conditions, s
 | [09 · For Loops](09_Chapter_Loops/) | Repetition, loop initialization/condition/update, and practice questions | [For loop](09_Chapter_Loops/64_For_Loop.js) |
 | [10 · While Loops](10_Chapter_While_Loop/) | Condition-first loops, counters, and breaking out of a loop | [While loop](10_Chapter_While_Loop/70_ICU.js) |
 | [11 · Do…While Loops](11_Chapter__Do_While_Loop/) | Body-first repetition, nested loops, and comparison with `while` | [Do…while vs. while](11_Chapter__Do_While_Loop/75.IQ.js) |
-| [12 · Arrays](12_Chapter_Arrays/) | Creating, accessing, modifying, searching, iterating, and transforming arrays | [Array transformations](12_Chapter_Arrays/89_Array_Transform.js) |
+| [12 · Arrays](12_Chapter_Arrays/) | Creating, accessing, modifying, searching, sorting, slicing, combining, copying, destructuring, and transforming arrays | [Array sorting](12_Chapter_Arrays/90_Array_Sorting.js) |
 
 ### Chapter Diagrams
 
@@ -79,6 +79,9 @@ node 09_Chapter_Loops/64_For_Loop.js
 node 10_Chapter_While_Loop/70_ICU.js
 node 11_Chapter__Do_While_Loop/75.IQ.js
 node 12_Chapter_Arrays/89_Array_Transform.js
+node 12_Chapter_Arrays/90_Array_Sorting.js
+node 12_Chapter_Arrays/93_Array_slicing.js
+node 12_Chapter_Arrays/100_Swap.js
 ```
 
 Each file is a standalone example. Some files in the user-input chapter wait for terminal input; `59_UI.js` uses the browser's `prompt()` API, and `61_Prompt_Sync.js` requires the separate `prompt-sync` package.
@@ -277,7 +280,20 @@ The examples require Node.js 18 or later. Most use only Node.js built-ins; to ru
 |   |-- 86_Searching.js
 |   |-- 87_Find.js
 |   |-- 88_Iterate.js
-|   `-- 89_Array_Transform.js
+|   |-- 89_Array_Transform.js
+|   |-- 90_Array_Sorting.js
+|   |-- 91_Array_Sorting.js
+|   |-- 91_Lexicographic_Explaination.md
+|   |-- 92_Array_Normal_Soting.js
+|   |-- 93_Array_slicing.js
+|   |-- 93_Slice_Explained.md
+|   |-- 94_Array_Concat.js
+|   |-- 95_Array_Check.js
+|   |-- 96_Array_Transform.js
+|   |-- 97_Array_copy.js
+|   |-- 98_Array_Destructing.js
+|   |-- 99_Array_Destruct.js
+|   `-- 100_Swap.js
 `-- Oct_Task/
     |-- 01.Hello World.js
     |-- 02.How to Take Input from Users.js
