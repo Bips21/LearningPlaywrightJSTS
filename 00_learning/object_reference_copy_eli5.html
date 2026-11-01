@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Object References and Copies, Explained Simply</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        color: #202124;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+
+      pre {
+        overflow-x: auto;
+        padding: 1rem;
+        border-radius: 0.5rem;
+        background: #f1f3f4;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Object references and copies, explained simply</h1>
+      <p>
+        Imagine an object is a toy stored in a box. A variable holding an
+        object holds a reference to that box, not a second toy.
+      </p>
+
+      <h2>Two names, one object</h2>
+      <pre><code>const original = { color: "blue" };
+const alias = original;
+
+alias.color = "green";
+console.log(original.color); // "green"</code></pre>
+      <p>
+        Assigning an object to another variable copies its reference. Both
+        variables can reach the same object, so changing it through either
+        variable is visible through the other.
+      </p>
+
+      <h2>A shallow copy makes a new outer object</h2>
+      <pre><code>const original = {
+  name: "Ari",
+  toy: { color: "blue" }
+};
+const copy = { ...original };
+
+copy.name = "Sam";
+copy.toy.color = "green";
+
+console.log(original.name);     // "Ari"
+console.log(original.toy.color); // "green"</code></pre>
+      <p>
+        Object spread creates a new outer object. Nested objects are still
+        shared references, so this is a shallow copy, not a complete copy.
+      </p>
+
+      <h2>A deep copy separates nested data too</h2>
+      <pre><code>const original = {
+  name: "Ari",
+  toy: { color: "blue" }
+};
+const copy = structuredClone(original);
+
+copy.toy.color = "green";
+console.log(original.toy.color); // "blue"</code></pre>
+      <p>
+        For structured-cloneable values, <code>structuredClone()</code>
+        creates a copy that includes nested data. It cannot clone every
+        JavaScript value, such as functions; check the supported value types
+        before using it with other kinds of objects.
+      </p>
+
+      <h2>Remember</h2>
+      <ul>
+        <li>Assigning an object to another variable does not copy the object.</li>
+        <li>A shallow copy duplicates only the outer object.</li>
+        <li>A deep copy duplicates nested structured-cloneable data too.</li>
+      </ul>
+    </main>
+  </body>
+</html>

@@ -10,6 +10,7 @@ A hands-on learning project for building JavaScript fundamentals and progressing
 
 - [Project Overview](#project-overview)
 - [Chapter-by-Chapter Learning Guide](#chapter-by-chapter-learning-guide)
+- [Supplementary Learning Folders](#supplementary-learning-folders)
 - [Chapter Diagrams](#chapter-diagrams)
 - [JavaScript Examples](#javascript-examples)
 - [Practice Tasks](#practice-tasks)
@@ -46,6 +47,15 @@ Start with JavaScript syntax, values, and operators; then practice conditions, s
 | [10 · While Loops](10_Chapter_While_Loop/) | Condition-first loops, counters, and breaking out of a loop | [While loop](10_Chapter_While_Loop/70_ICU.js) |
 | [11 · Do…While Loops](11_Chapter__Do_While_Loop/) | Body-first repetition, nested loops, and comparison with `while` | [Do…while vs. while](11_Chapter__Do_While_Loop/75.IQ.js) |
 | [12 · Arrays](12_Chapter_Arrays/) | Creating, accessing, modifying, searching, sorting, slicing, combining, copying, destructuring, and transforming arrays | [Array sorting](12_Chapter_Arrays/90_Array_Sorting.js) |
+
+## Supplementary Learning Folders
+
+These resources complement the numbered JavaScript chapters:
+
+| Folder | What it contains |
+| --- | --- |
+| [`00_learning/`](00_learning/) | Notes comparing `charAt()` and `at()`, explaining object references and copies, and introducing less frequently used string methods: [charAt() vs. at()](00_learning/chatAt_vs_At_string.md), [object references and copies](00_learning/object_reference_copy_eli5.html), and [rarely needed string methods](00_learning/rarely_needed_string_methods.md) |
+| [`DeepEval/`](DeepEval/) | Reserved for future AI testing and evaluation learning; no learning materials have been added yet |
 
 ### Chapter Diagrams
 
@@ -180,6 +190,12 @@ The examples require Node.js 18 or later. Most use only Node.js built-ins; to ru
 |       |-- 02_Problem_Statement.md
 |       |-- 03_Anti_Hallucination.md
 |       `-- 04_RICEPOT_Generic_QA_Template.md
+|-- 00_learning/
+|   |-- chatAt_vs_At_string.md
+|   |-- object_reference_copy_eli5.html
+|   `-- rarely_needed_string_methods.md
+|-- DeepEval/
+|   `-- .gitkeep
 |-- 01_Chapter_JS_Basics/
 |   |-- 01_HelloWorld.js
 |   `-- 02_Math.js
