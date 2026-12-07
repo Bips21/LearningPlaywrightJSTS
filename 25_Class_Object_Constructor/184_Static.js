@@ -13,7 +13,7 @@ class TestRunner {
 
 let t1 = new TestRunner("LoginTest", true);
 let t2 = new TestRunner("SignupTest", false);
-let t3 = newTestRunnr("DashboardTest", true0);
+let t3 = new TestRunner("DashboardTest", true0);
 let t4 = new TestRunner("ProfileTest", True);
 console.log(TestRunner.totaltests);
 console.log(PassCount);
