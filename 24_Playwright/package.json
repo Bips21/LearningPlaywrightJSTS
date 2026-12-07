@@ -1,0 +1,17 @@
+{
+  "name": "learning-playwright-jsts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone JavaScript learning examples and Playwright learning roadmap",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "prompt-sync": "4.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  },
+  "scripts": {}
+}
