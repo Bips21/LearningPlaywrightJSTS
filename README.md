@@ -47,6 +47,25 @@ Start with JavaScript syntax, values, and operators; then practice conditions, s
 | [10 · While Loops](10_Chapter_While_Loop/) | Condition-first loops, counters, and breaking out of a loop | [While loop](10_Chapter_While_Loop/70_ICU.js) |
 | [11 · Do…While Loops](11_Chapter__Do_While_Loop/) | Body-first repetition, nested loops, and comparison with `while` | [Do…while vs. while](11_Chapter__Do_While_Loop/75.IQ.js) |
 | [12 · Arrays](12_Chapter_Arrays/) | Creating, accessing, modifying, searching, sorting, slicing, combining, copying, destructuring, and transforming arrays | [Array sorting](12_Chapter_Arrays/90_Array_Sorting.js) |
+| [13 · Functions](13_Chapter_Functions/) | Function declarations, expressions, arrow functions, IIFE, arguments, return values, and spread arguments | [Function examples](13_Chapter_Functions/101_Function.js) |
+| [14 · `var`, `let`, `const` & Hoisting](14_Chapter_Var_Let_Const_Hoisting/) | Declarations, scope, hoisting, temporal dead zones, and `typeof` edge cases | [Hoisting](14_Chapter_Var_Let_Const_Hoisting/121_Var_Hoisting.js) |
+| [15 · Closures](15_Chapter_Function_Closure/) | Lexical scope and closure behavior | [Closure example](15_Chapter_Function_Closure/128_Closure.js) |
+| [16 · Strings](16_Chapter_String/) | String creation, built-in methods, and searching | [String methods](16_Chapter_String/130_String_fn.js) |
+| [17 · Objects](17_Chapter_Object_JS/) | Object creation, copies, configuration, pass-by-reference/value, and deep versus shallow copies | [Object examples](17_Chapter_Object_JS/132_Objects.js) |
+| [18 · Multi-Dimensional Arrays](18_Chapter_Multi_Dimensional_Array/) | 2D arrays, array functions, and nested-array patterns | [2D array](18_Chapter_Multi_Dimensional_Array/141_2D_Array.js) |
+| [19 · Callbacks](19_Chapter_Callback/) | Synchronous and asynchronous callbacks, callback hell, and practical QA examples | [Callback examples](19_Chapter_Callback/147_Callback.js) |
+| [20 · Promises](20_Chapter_Promise/) | Promise creation, settlement, `all`, `allSettled`, and `race` | [Promises](20_Chapter_Promise/155_Promise.js) |
+| [21 · Async/Await](21_Chapter_Async_Await/) | Async functions, sequential and parallel work, and Playwright examples | [Async/await](21_Chapter_Async_Await/162_Async_Await.js) |
+| [22 · Export & Import](22_Chapter_Export_Import/) | JavaScript modules, exports, imports, utilities, and logger examples | [Module example](22_Chapter_Export_Import/172_Export_Import.js) |
+| [23 · Classes & Objects](23_Chapter_Class_Objects/) | Class syntax and object-oriented basics | [Class example](23_Chapter_Class_Objects/175_Class.js) |
+| [24 · Playwright](24_Playwright/) | Playwright test setup, configuration, and an example test | [Example test](24_Playwright/tests/example.spec.ts) |
+| [25 · Constructors](25_Class_Object_Constructor/) | Constructors, access modifiers, static members, and real-world examples | [Constructor example](25_Class_Object_Constructor/176_Cons.js) |
+| [26 · Encapsulation](26_OOPS_Encapsulation/) | Encapsulation patterns and practice questions | [Encapsulation example](26_OOPS_Encapsulation/188_Encapsulation.js) |
+| [27 · Inheritance](27_OOPS_Inheritence/) | Single, multilevel, multiple, hierarchical, and hybrid inheritance patterns | [Inheritance example](27_OOPS_Inheritence/01_Single_Inheritence/195_Single_Inherit.js) |
+| [28 · Polymorphism](28_Polymorphism/) | Runtime polymorphism examples | [Polymorphism example](28_Polymorphism/Run_Time/207_RTP.js) |
+| [29 · Interview Questions](29_IQ/) | Additional JavaScript interview-practice programs | [Practice 209](29_IQ/209.js) |
+| [30 · TypeScript Basics](30_Typescript/) | TypeScript introduction and typed JavaScript fundamentals | [TypeScript hello world](30_Typescript/213.ts) |
+| [31 · TypeScript Types & Functions](31_Typescript/) | Primitive types, arrays, annotations, function signatures, and `never` | [Primitive types](31_Typescript/215_Basic.ts) |
 
 ## Supplementary Learning Folders
 
@@ -126,7 +145,7 @@ A `for` or `while` loop checks its condition before each iteration. A `do...whil
 
 ### Functions
 
-Functions group reusable logic behind parameters and can return a value. This is a preview concept for a future learning step; a functions chapter is not currently included in the repository.
+Functions group reusable logic behind parameters and can return a value. Start with the declarations and function forms in Chapter 13, then continue with closures and modern module syntax.
 
 <p align="center">
   <img src="assets/images/function-anatomy.svg" alt="Function diagram showing arguments passed to parameters, processed by a function body, and returned as a result" width="100%">
@@ -134,7 +153,7 @@ Functions group reusable logic behind parameters and can return a value. This is
 
 ## Playwright Learning Roadmap
 
-Playwright is a roadmap goal, not an implemented test suite in this repository yet. After practicing the JavaScript chapters, progress through TypeScript and the steps below:
+The repository now includes a Playwright project setup in [24_Playwright/](24_Playwright/). After practicing the JavaScript chapters, use the local setup and continue through TypeScript and the steps below:
 
 1. **Prepare:** Learn TypeScript basics and install Playwright with its supported test runner.
 2. **Set up:** Create a test project and install the browsers needed for your tests.
@@ -154,8 +173,9 @@ For current installation and API guidance, see the [official Playwright document
 2. Clone this repository and open a terminal in its root folder.
 3. Run one of the examples above with `node`.
 4. Follow the chapters in order, experimenting with the examples as you go.
+5. For the Playwright exercises, run `npm install` from [24_Playwright/](24_Playwright/) and use the scripts or Playwright CLI described in that project's configuration.
 
-The examples require Node.js 18 or later. Most use only Node.js built-ins; to run `61_Prompt_Sync.js`, install the pinned `prompt-sync` dependency once with `npm ci` from the repository root.
+The JavaScript examples require Node.js 18 or later and mostly use Node.js built-ins. `61_Prompt_Sync.js` requires the separate `prompt-sync` package.
 
 ## Project Structure
 
@@ -310,7 +330,26 @@ The examples require Node.js 18 or later. Most use only Node.js built-ins; to ru
 |   |-- 98_Array_Destructing.js
 |   |-- 99_Array_Destruct.js
 |   `-- 100_Swap.js
-`-- Oct_Task/
+|-- 13_Chapter_Functions/
+|-- 14_Chapter_Var_Let_Const_Hoisting/
+|-- 15_Chapter_Function_Closure/
+|-- 16_Chapter_String/
+|-- 17_Chapter_Object_JS/
+|-- 18_Chapter_Multi_Dimensional_Array/
+|-- 19_Chapter_Callback/
+|-- 20_Chapter_Promise/
+|-- 21_Chapter_Async_Await/
+|-- 22_Chapter_Export_Import/
+|-- 23_Chapter_Class_Objects/
+|-- 24_Playwright/
+|-- 25_Class_Object_Constructor/
+|-- 26_OOPS_Encapsulation/
+|-- 27_OOPS_Inheritence/
+|-- 28_Polymorphism/
+|-- 29_IQ/
+|-- 30_Typescript/
+|-- 31_Typescript/
+|-- Oct_Task/
     |-- 01.Hello World.js
     |-- 02.How to Take Input from Users.js
     |-- 03.Table Print using System.out.printf.js
@@ -318,5 +357,3 @@ The examples require Node.js 18 or later. Most use only Node.js built-ins; to ru
     |-- 05.Grade Calculator.js
     `-- 07.Triangle Classifier.js
 ```
-
-Use `npm ci` at the repository root to install the declared dependency for `61_Prompt_Sync.js`. The `node_modules/` directory is ignored by Git.
